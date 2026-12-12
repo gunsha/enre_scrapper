@@ -197,6 +197,9 @@ function scrapeTariffData(htmlString, daysInMonth) {
     }
 
     // Clean section name for use as object key
+    if(sectionName === 'Tarifa 1 - R  sin subsidio') {
+      sectionName = 'T1R2';
+    }
     const sectionKey = sectionName
       .toLowerCase()
       .replace(/\s+/g, "_")

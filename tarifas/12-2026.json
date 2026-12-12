@@ -1,0 +1,1617 @@
+{
+  "t1r2": {
+    "nombre": "T1R2",
+    "categorias": [
+      {
+        "categoria": "R1",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 1911.82,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 168.768,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 74.62265161290323,
+            "piso": 204.20928
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 1865.4,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 167.804,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 72.8107741935484,
+            "piso": 203.04283999999998
+          }
+        }
+      },
+      {
+        "categoria": "R2",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 4077.62,
+            "unidad": "$/mes",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 169.465,
+            "unidad": "$/kWh",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 159.15871612903226,
+            "piso": 205.05265
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 3915.51,
+            "unidad": "$/mes",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 168.411,
+            "unidad": "$/kWh",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 152.83119677419356,
+            "piso": 203.77731
+          }
+        }
+      },
+      {
+        "categoria": "R3",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 13390,
+            "unidad": "$/mes",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 182.353,
+            "unidad": "$/kWh",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 522.641935483871,
+            "piso": 220.64713
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 12816.73,
+            "unidad": "$/mes",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 181.292,
+            "unidad": "$/kWh",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 500.2659129032258,
+            "piso": 219.36332
+          }
+        }
+      },
+      {
+        "categoria": "R4",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 21420.99,
+            "unidad": "$/mes",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 186.547,
+            "unidad": "$/kWh",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 836.1096096774194,
+            "piso": 225.72187
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 20900.79,
+            "unidad": "$/mes",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 185.646,
+            "unidad": "$/kWh",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 815.8050290322581,
+            "piso": 224.63165999999998
+          }
+        }
+      },
+      {
+        "categoria": "R5",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 45149.38,
+            "unidad": "$/mes",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 186.862,
+            "unidad": "$/kWh",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 1762.2822516129029,
+            "piso": 226.10302
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 45191.17,
+            "unidad": "$/mes",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 198.851,
+            "unidad": "$/kWh",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 1763.9134096774192,
+            "piso": 240.60970999999998
+          }
+        }
+      },
+      {
+        "categoria": "R6",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 70422.26,
+            "unidad": "$/mes",
+            "rango": [
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 203.681,
+            "unidad": "$/kWh",
+            "rango": [
+              "700"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2748.7398258064513,
+            "piso": 246.45401
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 68574.74,
+            "unidad": "$/mes",
+            "rango": [
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 216.769,
+            "unidad": "$/kWh",
+            "rango": [
+              "700"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2676.626948387097,
+            "piso": 262.29049
+          }
+        }
+      }
+    ]
+  },
+  "tarifa_1_r_con_subsidio": {
+    "nombre": "Tarifa 1 - R con subsidio",
+    "categorias": [
+      {
+        "categoria": "R1",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 1911.82,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 70.908,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 74.62265161290323,
+            "piso": 85.79868
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 1865.4,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 70.131,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "150"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 72.8107741935484,
+            "piso": 84.85851
+          }
+        }
+      },
+      {
+        "categoria": "R2",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 4077.62,
+            "unidad": "$/mes",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 169.465,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 159.15871612903226,
+            "piso": 205.05265
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 3915.51,
+            "unidad": "$/mes",
+            "rango": [
+              "151",
+              "400"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 168.411,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 152.83119677419356,
+            "piso": 203.77731
+          }
+        }
+      },
+      {
+        "categoria": "R3",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 13390,
+            "unidad": "$/mes",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 182.353,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 522.641935483871,
+            "piso": 220.64713
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 12816.73,
+            "unidad": "$/mes",
+            "rango": [
+              "401",
+              "500"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 181.292,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 500.2659129032258,
+            "piso": 219.36332
+          }
+        }
+      },
+      {
+        "categoria": "R4",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 21420.99,
+            "unidad": "$/mes",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 186.547,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 836.1096096774194,
+            "piso": 225.72187
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 20900.79,
+            "unidad": "$/mes",
+            "rango": [
+              "501",
+              "600"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 185.646,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 815.8050290322581,
+            "piso": 224.63165999999998
+          }
+        }
+      },
+      {
+        "categoria": "R5",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 45149.38,
+            "unidad": "$/mes",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 186.862,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 1762.2822516129029,
+            "piso": 226.10302
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 45191.17,
+            "unidad": "$/mes",
+            "rango": [
+              "601",
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 198.851,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 1763.9134096774192,
+            "piso": 240.60970999999998
+          }
+        }
+      },
+      {
+        "categoria": "R6",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 70422.26,
+            "unidad": "$/mes",
+            "rango": [
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 203.681,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2748.7398258064513,
+            "piso": 246.45401
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 68574.74,
+            "unidad": "$/mes",
+            "rango": [
+              "700"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 216.769,
+            "unidad": "$/kWh",
+            "rango": [
+              "excedente",
+              "a",
+              "consumo",
+              "base"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2676.626948387097,
+            "piso": 262.29049
+          }
+        }
+      }
+    ]
+  },
+  "tarifa_1_g": {
+    "nombre": "Tarifa 1 - G",
+    "categorias": [
+      {
+        "categoria": "G1",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 21018.09,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "800"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 296.826,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "800"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 820.3835129032258,
+            "piso": 359.15946
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 20658.54,
+            "unidad": "$/mes",
+            "rango": [
+              "0",
+              "800"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 277.317,
+            "unidad": "$/kWh",
+            "rango": [
+              "0",
+              "800"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 806.3494645161289,
+            "piso": 335.55357
+          }
+        }
+      },
+      {
+        "categoria": "G2",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 21018.09,
+            "unidad": "$/mes",
+            "rango": [
+              "801",
+              "2000"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 324.498,
+            "unidad": "$/kWh",
+            "rango": [
+              "801",
+              "2000"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 820.3835129032258,
+            "piso": 392.64257999999995
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 20658.54,
+            "unidad": "$/mes",
+            "rango": [
+              "801",
+              "2000"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 303.082,
+            "unidad": "$/kWh",
+            "rango": [
+              "801",
+              "2000"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 806.3494645161289,
+            "piso": 366.72922
+          }
+        }
+      },
+      {
+        "categoria": "G3",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 21018.09,
+            "unidad": "$/mes",
+            "rango": [
+              "2000"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 327.511,
+            "unidad": "$/kWh",
+            "rango": [
+              "2000"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 820.3835129032258,
+            "piso": 396.28831
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 20658.54,
+            "unidad": "$/mes",
+            "rango": [
+              "2000"
+            ]
+          },
+          "cargo_variable": {
+            "valor": 310.443,
+            "unidad": "$/kWh",
+            "rango": [
+              "2000"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 806.3494645161289,
+            "piso": 375.63602999999995
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 1 -AP",
+        "edenor": {
+          "cargo_variable": {
+            "valor": 274.591,
+            "unidad": "$/kWh"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0,
+            "piso": 332.25511
+          }
+        },
+        "edesur": {
+          "cargo_variable": {
+            "valor": 249.904,
+            "unidad": "$/kWh"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0,
+            "piso": 302.38383999999996
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 2",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 51558,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 24161.43,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 13288.69,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 153.653,
+            "unidad": "$/kW"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2012.4251612903226,
+            "piso": 185.92012999999997
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 54865.98,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 19885.01,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 12635.21,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 154.812,
+            "unidad": "$/kW"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2141.5430903225806,
+            "piso": 187.32252
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - BT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 21534.42,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 13949.08,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 151.856,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 183.74576
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 15014.71,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 11967.78,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 153.07,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 185.2147
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - MT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 10182.83,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 15315.39,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 144.317,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 174.62357
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 6487.94,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 13570.83,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 145.47,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 176.0187
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - AT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 2673.05,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 12426.92,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 138.393,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 167.45552999999998
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 1704.32,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 12380.37,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 139.5,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 168.795
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - BT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 21534.42,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 13949.08,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 173.902,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 210.42141999999998
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 15014.71,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 11967.78,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 175.115,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 211.88915
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - MT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 10182.83,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 15315.39,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 165.268,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 199.97428
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 6487.94,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 13570.83,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 166.422,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 201.37062
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - AT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 2673.05,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 12426.92,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 158.485,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 191.76685
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 1704.32,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 12380.37,
+            "unidad": "$/kW-mes"
+          },
+          "cargo_variable": {
+            "valor": 159.591,
+            "unidad": "$/kWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 193.10511
+          }
+        }
+      }
+    ]
+  },
+  "tarifas_servicio_de_peaje": {
+    "nombre": "TARIFAS SERVICIO DE PEAJE",
+    "categorias": [
+      {
+        "categoria": "Tarifa 2",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 51558,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 24161,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1662,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 17436,
+            "unidad": "$/MWh"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2012.4251612903226,
+            "piso": 21097.559999999998
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 54865.98,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 19885,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1580,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 17567,
+            "unidad": "$/MWh"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 2141.5430903225806,
+            "piso": 21256.07
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - BT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 21534,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1745,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 17231.87,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 20850.5627
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 15014,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1497,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 17369.6,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 21017.215999999997
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - MT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 10182,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1121,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 9692.93,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 11728.4453
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 6487,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 993601,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 9770.4,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 11822.184
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - AT < 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 2673,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 361949,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 3769.47,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 4561.0587
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 1704,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 360593,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 3799.6,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 4597.516
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - BT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 21534,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1745,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 19733.5,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 23877.535
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 15014,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1497,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 19871.23,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 24044.188299999998
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - MT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 10182,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 1121,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 11100.1,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 13431.121
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 6487,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 993601,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 11177.57,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 13524.859699999999
+          }
+        }
+      },
+      {
+        "categoria": "Tarifa 3 - AT > 300",
+        "edenor": {
+          "cargo_fijo": {
+            "valor": 204257.51,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 2673,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 361949,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 4316.7,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 7972.631841935484,
+            "piso": 5223.206999999999
+          }
+        },
+        "edesur": {
+          "cargo_fijo": {
+            "valor": 217287.36,
+            "unidad": "$/mes"
+          },
+          "cargo_por_potencia_contratada": {
+            "valor": 1704,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_por_potencia_adquirida": {
+            "valor": 360593,
+            "unidad": "$/MW-mes"
+          },
+          "cargo_variable": {
+            "valor": 4346.83,
+            "unidad": "$/MWh",
+            "rango": [
+              "valle"
+            ]
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 8481.216309677418,
+            "piso": 5259.6642999999995
+          }
+        }
+      },
+      {
+        "categoria": "",
+        "edenor": {
+          "tarifa_1_r1": {
+            "valor": 5546.89,
+            "unidad": "$"
+          },
+          "tarifa_1_g_y_ap": {
+            "valor": 33549.16,
+            "unidad": "$"
+          },
+          "tarifa_2_y_tarifa_3": {
+            "valor": 88721.17,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        },
+        "edesur": {
+          "tarifa_1_r1": {
+            "valor": 5469.83,
+            "unidad": "$"
+          },
+          "tarifa_1_g_y_ap": {
+            "valor": 33083.01,
+            "unidad": "$"
+          },
+          "tarifa_2_y_tarifa_3": {
+            "valor": 87488.33,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        }
+      },
+      {
+        "categoria": "Comunes",
+        "edenor": {
+          "a_reas_monof_sicas": {
+            "valor": 67545.37,
+            "unidad": "$"
+          },
+          "subterr_neas": {
+            "valor": 209802.97,
+            "unidad": "$"
+          },
+          "a_reas_trif_sicas": {
+            "valor": 127819.87,
+            "unidad": "$"
+          },
+          "subterr_neas_trif_sicas": {
+            "valor": 320750.78,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        },
+        "edesur": {
+          "a_reas_monof_sicas": {
+            "valor": 66606.73,
+            "unidad": "$"
+          },
+          "subterr_neas": {
+            "valor": 206887.59,
+            "unidad": "$"
+          },
+          "a_reas_trif_sicas": {
+            "valor": 126043.68,
+            "unidad": "$"
+          },
+          "subterr_neas_trif_sicas": {
+            "valor": 316293.71,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        }
+      },
+      {
+        "categoria": "Especiales",
+        "edenor": {
+          "a_reas_monof_sicas": {
+            "valor": 177267.37,
+            "unidad": "$"
+          },
+          "subterr_neas": {
+            "valor": 570340.32,
+            "unidad": "$"
+          },
+          "a_reas_trif_sicas": {
+            "valor": 312326.03,
+            "unidad": "$"
+          },
+          "subterr_neas_trif_sicas": {
+            "valor": 589638.87,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        },
+        "edesur": {
+          "a_reas_monof_sicas": {
+            "valor": 174804.12,
+            "unidad": "$"
+          },
+          "subterr_neas": {
+            "valor": 562414.93,
+            "unidad": "$"
+          },
+          "a_reas_trif_sicas": {
+            "valor": 307986.02,
+            "unidad": "$"
+          },
+          "subterr_neas_trif_sicas": {
+            "valor": 581445.35,
+            "unidad": "$"
+          },
+          "valor_final": {
+            "cargo_fijo_dia": 0
+          }
+        }
+      }
+    ]
+  }
+}
