@@ -282,6 +282,70 @@ function extractCSVFromJSONCategoryProvider(
   return result;
 }
 
+async function fetchText(url, label, log, logError) {
+  const maxAttempts = 3;
+  let lastError;
+
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      log(`Fetching ${label} from ${url} (attempt ${attempt}/${maxAttempts})`);
+      const response = await fetch(url, {
+        signal: AbortSignal.timeout(30_000),
+        headers: {
+          "User-Agent": "Mozilla/5.0 (compatible; enre-scrapper/1.0)",
+          Accept: "text/html,application/xhtml+xml",
+        },
+      });
+      log(`${label} responded with HTTP ${response.status}`);
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status} ${response.statusText}`);
+      }
+      return await response.text();
+    } catch (error) {
+      lastError = error;
+      logError(`${label} fetch attempt ${attempt} failed`, error);
+      if (attempt < maxAttempts) {
+        const delayMs = attempt * 2_000;
+        log(`Retrying ${label} in ${delayMs}ms`);
+        await Bun.sleep(delayMs);
+      }
+    }
+  }
+
+  log(`Falling back to curl for ${label}`);
+  try {
+    const proc = Bun.spawn(
+      [
+        "curl",
+        "-fsSL",
+        "--connect-timeout",
+        "30",
+        "--max-time",
+        "60",
+        "--retry",
+        "3",
+        "--retry-delay",
+        "2",
+        url,
+      ],
+      { stdout: "pipe", stderr: "pipe" }
+    );
+    const [stdout, stderr, exitCode] = await Promise.all([
+      new Response(proc.stdout).text(),
+      new Response(proc.stderr).text(),
+      proc.exited,
+    ]);
+    if (exitCode !== 0) {
+      throw new Error(`curl exited with code ${exitCode}: ${stderr.trim()}`);
+    }
+    log(`curl successfully fetched ${label}`);
+    return stdout;
+  } catch (curlError) {
+    logError(`curl fallback failed for ${label}`, curlError);
+    throw lastError;
+  }
+}
+
 (async () => {
   const log = (message) => console.log(`[${new Date().toISOString()}] INFO ${message}`);
   const logError = (message, error) =>
@@ -289,10 +353,7 @@ function extractCSVFromJSONCategoryProvider(
 
   const baseUrl = "https://www.enre.gov.ar/web/TARIFASD.nsf/";
   const indexUrl = baseUrl + "todoscuadros?OpenView&collapseview";
-  log(`Fetching tariff index from ${indexUrl}`);
-  const baseResponse = await fetch(indexUrl);
-  log(`Tariff index responded with HTTP ${baseResponse.status}`);
-  const baseHtmlString = await baseResponse.text();
+  const baseHtmlString = await fetchText(indexUrl, "tariff index", log, logError);
   const baseDoc = new DOMParser().parseFromString(baseHtmlString, "text/html");
   const lista = [];
   baseDoc
@@ -324,15 +385,17 @@ function extractCSVFromJSONCategoryProvider(
       }
 
       try {
-        log(`Fetching ${item[0]} from ${item[1]}`);
         const daysInMonth = new Date(
           parseInt(item[0].split("-")[1]),
           parseInt(item[0].split("-")[0]),
           0
         ).getDate();
-        const response = await fetch(item[1]);
-        log(`${item[0]} responded with HTTP ${response.status}`);
-        const htmlString = await response.text();
+        const htmlString = await fetchText(
+          item[1],
+          item[0],
+          log,
+          logError
+        );
         const result = scrapeTariffData(htmlString, daysInMonth);
         const sectionCount = Object.keys(result).length;
         log(`Parsed ${item[0]}: ${sectionCount} section(s)`);
