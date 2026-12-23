@@ -1,8 +1,9 @@
-// const lista = require("./lista.json");
-const fs = require("fs");
-const path = require("path");
-const { JSDOM } = require("jsdom");
+import fs from "node:fs";
+import path from "node:path";
+import { JSDOM } from "jsdom";
+
 const { DOMParser } = new JSDOM().window;
+const rootDir = import.meta.dir;
 
 function scrapeTariffData(htmlString, daysInMonth) {
   // Create a DOM parser to work with the HTML
@@ -302,10 +303,10 @@ function extractCSVFromJSONCategoryProvider(
     for (let i = 0; i < lista.length; i++) {
       // item[0] is a date in format MM-YYYY
       const item = lista[i];
-      const filePath = path.join(__dirname, "tarifas", `${item[0]}.json`);
+      const filePath = path.join(rootDir, "tarifas", `${item[0]}.json`);
       const provider = "edesur";
       const providerCsvPath = path.join(
-        __dirname,
+        rootDir,
         "tarifas",
         `${provider}.csv`
       );
@@ -340,7 +341,7 @@ function extractCSVFromJSONCategoryProvider(
               excedente_final: csvResult[7],
             };
             fs.writeFileSync(
-              path.join(__dirname, "tarifas", `${provider}_latest.json`),
+              path.join(rootDir, "tarifas", `${provider}_latest.json`),
               JSON.stringify(jsonResult, null, 2)
             );
           }

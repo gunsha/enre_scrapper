@@ -1,7 +1,4 @@
-# This workflow will do a clean installation of node dependencies, cache/restore them, build the source code and run tests across different versions of node
-# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-nodejs
-
-name: Node.js CI
+name: Bun CI
 
 on:
   push:
@@ -11,6 +8,9 @@ on:
   schedule:
     - cron: '0 6 * * *'
 
+permissions:
+  contents: write
+
 jobs:
   build:
 
@@ -18,8 +18,12 @@ jobs:
     steps:
     - uses: actions/checkout@v4
       name: Search Updates
-    - run: npm ci
-    - run: node tarifas.js
+    - uses: oven-sh/setup-bun@v2
+      name: Setup Bun
+      with:
+        bun-version: latest
+    - run: bun install --frozen-lockfile
+    - run: bun run start
       name: Push updates
     - run: |
         git config --global user.name "Gunsha"

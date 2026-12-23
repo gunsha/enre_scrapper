@@ -2,13 +2,15 @@
   "name": "scrapper_enre",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "tarifas.js",
   "scripts": {
+    "start": "bun tarifas.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "jsdom": "^26.1.0"
+    "jsdom": "^31.3.0"
   }
 }
