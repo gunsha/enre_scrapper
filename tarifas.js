@@ -283,10 +283,15 @@ function extractCSVFromJSONCategoryProvider(
 }
 
 (async () => {
+  const log = (message) => console.log(`[${new Date().toISOString()}] INFO ${message}`);
+  const logError = (message, error) =>
+    console.error(`[${new Date().toISOString()}] ERROR ${message}`, error);
+
   const baseUrl = "https://www.enre.gov.ar/web/TARIFASD.nsf/";
-  const baseResponse = await fetch(
-    baseUrl + "todoscuadros?OpenView&collapseview"
-  );
+  const indexUrl = baseUrl + "todoscuadros?OpenView&collapseview";
+  log(`Fetching tariff index from ${indexUrl}`);
+  const baseResponse = await fetch(indexUrl);
+  log(`Tariff index responded with HTTP ${baseResponse.status}`);
   const baseHtmlString = await baseResponse.text();
   const baseDoc = new DOMParser().parseFromString(baseHtmlString, "text/html");
   const lista = [];
@@ -298,6 +303,8 @@ function extractCSVFromJSONCategoryProvider(
         baseUrl + e.href.toLowerCase().replace("/web\\tarifasd.nsf/", ""),
       ])
     );
+
+  log(`Found ${lista.length} tariff entr${lista.length === 1 ? "y" : "ies"}`);
 
   if (lista.length > 0) {
     for (let i = 0; i < lista.length; i++) {
@@ -311,56 +318,68 @@ function extractCSVFromJSONCategoryProvider(
         `${provider}.csv`
       );
 
-      if (!fs.existsSync(filePath)) {
-        try {
-          const daysInMonth = new Date(
-            parseInt(item[0].split("-")[1]),
-            parseInt(item[0].split("-")[0]),
-            0
-          ).getDate();
-          const response = await fetch(item[1]);
-          const htmlString = await response.text();
-          const result = scrapeTariffData(htmlString, daysInMonth);
-          const csvResult = extractCSVFromJSONCategoryProvider(
-            result,
-            item[0],
-            "T1R2",
-            "R2",
-            provider
+      if (fs.existsSync(filePath)) {
+        log(`Skipping ${item[0]}: ${filePath} already exists`);
+        continue;
+      }
+
+      try {
+        log(`Fetching ${item[0]} from ${item[1]}`);
+        const daysInMonth = new Date(
+          parseInt(item[0].split("-")[1]),
+          parseInt(item[0].split("-")[0]),
+          0
+        ).getDate();
+        const response = await fetch(item[1]);
+        log(`${item[0]} responded with HTTP ${response.status}`);
+        const htmlString = await response.text();
+        const result = scrapeTariffData(htmlString, daysInMonth);
+        const sectionCount = Object.keys(result).length;
+        log(`Parsed ${item[0]}: ${sectionCount} section(s)`);
+        const csvResult = extractCSVFromJSONCategoryProvider(
+          result,
+          item[0],
+          "T1R2",
+          "R2",
+          provider
+        );
+        // write a separated csv file without headers with the first item as this is the latest
+        if (i === 0) {
+          const jsonResult = {
+            fecha: csvResult[0],
+            cargo_fijo: csvResult[1],
+            cargo_fijo_final_dia: csvResult[2],
+            piso: csvResult[3],
+            piso_final: csvResult[4],
+            piso_limite: csvResult[5],
+            excedente: csvResult[6],
+            excedente_final: csvResult[7],
+          };
+          const latestPath = path.join(
+            rootDir,
+            "tarifas",
+            `${provider}_latest.json`
           );
-          // write a separated csv file without headers with the first item as this is the latest
-          if (i === 0) {
-            const jsonResult = {
-              fecha: csvResult[0],
-              cargo_fijo: csvResult[1],
-              cargo_fijo_final_dia: csvResult[2],
-              piso: csvResult[3],
-              piso_final: csvResult[4],
-              piso_limite: csvResult[5],
-              excedente: csvResult[6],
-              excedente_final: csvResult[7],
-            };
-            fs.writeFileSync(
-              path.join(rootDir, "tarifas", `${provider}_latest.json`),
-              JSON.stringify(jsonResult, null, 2)
-            );
-          }
-          if (!fs.existsSync(providerCsvPath)) {
-            fs.writeFileSync(
-              providerCsvPath,
-              "fecha,cargo_fijo,cargo_fijo_final_dia,piso,piso_final,piso_limite,excedente,excedente_final\n"
-            );
-          }
-          fs.appendFileSync(
-            providerCsvPath,
-            csvResult.join(",") + "\n",
-            "utf8"
-          );
-          fs.writeFileSync(filePath, JSON.stringify(result, null, 2));
-          console.log(`Data saved to ${filePath}`);
-        } catch (error) {
-          console.error("Error fetching data:", error);
+          fs.writeFileSync(latestPath, JSON.stringify(jsonResult, null, 2));
+          log(`Saved latest tariff snapshot to ${latestPath}`);
         }
+        if (!fs.existsSync(providerCsvPath)) {
+          fs.writeFileSync(
+            providerCsvPath,
+            "fecha,cargo_fijo,cargo_fijo_final_dia,piso,piso_final,piso_limite,excedente,excedente_final\n"
+          );
+          log(`Created CSV file at ${providerCsvPath}`);
+        }
+        fs.appendFileSync(
+          providerCsvPath,
+          csvResult.join(",") + "\n",
+          "utf8"
+        );
+        log(`Appended ${item[0]} to ${providerCsvPath}`);
+        fs.writeFileSync(filePath, JSON.stringify(result, null, 2));
+        log(`Saved ${item[0]} data to ${filePath}`);
+      } catch (error) {
+        logError(`Failed to process ${item[0]}`, error);
       }
     }
   }
